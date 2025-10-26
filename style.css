@@ -1,0 +1,104 @@
+body{
+    /* background-color: black; */
+}
+h1{
+    font-size: 50px ;
+    font-family:cursive ;
+    font-style: oblique;
+    color: rgb(0, 0, 0);
+    margin: 0px
+}
+p{
+    margin: 0px;
+    color: rgb(0, 0, 0);
+    padding: 10px;    
+    font-family: cursive;
+}
+li{
+    color: rgb(0, 0, 0);
+    margin: 0px;
+    font-family: cursive;
+    list-style-image: url(Five-pointed_star.svg.png);
+}
+table{
+    font-family: cursive;
+    border-spacing: 0px;
+    padding: 5px 30px 5px 10px;
+    border-spacing: 0px;
+    font-size: 15px;
+    margin: 0px
+    text-align:center;
+    background-color: #e0e9f0;
+    border-top: 1px solid #f1f8fe;
+    border-bottom: 1px solid #cbd2d8;
+    border-right: 1px solid #cbd2d8;
+    /* color: #fff; */
+    background-color: #90b4d6;
+    border-bottom: 2px solid #547ca0;
+    border-right: 1px solid #749abe;
+    border-top: 1px solid #90b4d6;
+    text-align: center;
+    text-shadow: 1px 1px 5px ;
+    letter-spacing: 0.15em;
+    text-shadow: 1px 1px 1px #fff;
+    background-color: #e8eff5;
+    -webkit-border-top-left-radius: 5px;
+    -moz-border-radius-topleft: 5px;
+    border-top-left-radius: 5px;
+    -webkit-border-top-right-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    border-top-right-radius: 5px;
+}
+th:hover
+{
+    background-color: #666666;
+    color: #d6d6d6;
+}
+td:hover{
+    background-color: bisque;
+    color: black;
+}
+fieldset{
+    font-family: cursive;
+    width: 310px;
+    margin-top: 20px;
+    border: 1px solid #d6d6d6;
+    background-color: #ffffff;
+    line-height: 1.6em;
+}
+legend{
+    font-style:italic;
+     color:#666666;
+}
+ :focus,
+ :hover {
+    font-family: cursive;
+ background-color: #d0e2f0;
+ border: 1px solid #999;}
+ input[type="submit"] {
+ border: 1px solid #006633;
+ background-color: #009966;
+ color: #FFFFFF;
+ border-radius: 5px;
+ padding: 5px;
+ margin-top: 10px;}
+ :hover {
+    font-family: cursive;
+ border: 1px solid #006633;
+353 LISTS, TABLES AND FORMS
+Example
+LISTS, TABLES AND FORMS
+ background-color: #00CC33;
+ color: blue;
+ cursor: pointer;}
+ /* {
+ float: left;
+ width: 160px;
+ clear: left;} */
+ .submit {
+    font-family: cursive;
+ width: 310px;
+ text-align: right;}
+ option{
+    font-family: cursive;
+ }
